@@ -2,6 +2,7 @@
 <h3 align="center">CSE Graduate • Python Developer • ML Enthusiast • Problem Solver</h3>
 
 <p align="center">
+  <a href="mailto:akshat12work@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" height="40" style="display:block; border:none;"></a>
   <a href="https://www.linkedin.com/in/akshat-jain-0263a721a/"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" height="40"/></a>
   <a href="https://github.com/akshatjain1252"><img src="https://img.icons8.com/fluent/48/000000/github.png" alt="Github" height="40"/></a>
   <a href="https://leetcode.com/akshatj1252/"><img src="https://assets.leetcode.com/static_assets/public/icons/favicon-96x96.png" alt="LeetCode" height="40"/></a>
@@ -21,8 +22,8 @@
 
 - 🎓 **4-year CSE Graduate** from **Manipal University Jaipur**
 - 💡 Passionate about **Development**, **Machine Learning** & **Problem Solving**
-- 📍 Based in **Noida, India**
-- 🌱 Currently exploring **AI/ML**, **NLP**, and **Backend Development**
+- 📍 Based in **Bangalore, India**
+- 🌱 Currently exploring **AI/ML** and **Backend Development**
 - ⚡ Fun fact: I enjoy building tools that make everyday tasks smarter and faster
 
 ---
@@ -41,20 +42,33 @@
 
 ### 🧰 Tech Toolbox
 
+### 🧰 Tech Toolbox
+
+#### 💻 Languages & Core
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-Natural%20Language-4B8BBE?style=for-the-badge&logo=openai&logoColor=white)
+
+#### 🤖 Generative AI & Automation
+![GenAI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-000000?style=for-the-badge)
+![AI Automation](https://img.shields.io/badge/AI%20Automation-FF6600?style=for-the-badge&logo=n8n&logoColor=white)
+
+#### 🗄️ Databases & Cache
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Postgres-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+#### ⚙️ Infrastructure & OS
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
 ### 🧪 Focus Areas
 
-- 🤖 **AI / Machine Learning** — Predictive models, NLP, Document Intelligence
+- 🤖 **AI / Machine Learning** — Predictive models,Document Intelligence
 - 🐍 **Python Development** — Automation, scripting, backend tools
 - 💻 **Systems Programming** — C++ based application development
 - 🧩 **Problem Solving** — DSA & competitive programming on LeetCode
